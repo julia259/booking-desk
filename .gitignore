@@ -4,3 +4,7 @@ runtime/
 Thumbs.db
 desktop.ini
 .folder-icon-backup.json
+icon.ico
+app/src/assets/folder.*
+.vscode/
+_local/
