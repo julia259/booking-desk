@@ -10,7 +10,7 @@ const nav=globalThis.navigator;
 const pref=preferences(storage,key,nav?.languages?.length?nav.languages:[nav?.language]);
 let lang=pref.language,result=null,urls=[],revision=0,busy=false;
 const t=name=>copy[lang][name];setLanguage(lang);
-const response=await fetch('./app.json');if(!response.ok)throw Error('Application metadata unavailable');const meta=await response.json();
+const response=await fetch('./app/app.json');if(!response.ok)throw Error('Application metadata unavailable');const meta=await response.json();
 const fields=[];
 for(const field of tool.fields){
  const label=document.createElement('label'),caption=document.createElement('span');label.htmlFor='field-'+field.key;let input;
